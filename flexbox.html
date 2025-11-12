@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .box{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 500px;
+            height: 500px;
+            border: solid;
+        }
+        .babyBox{
+            
+            width: 100px;
+            height: 100px;
+            background-color: crimson;
+        }
+        
+    </style>
+ </head>
+<body>
+    <div class="box"></div>
+    <script>
+        let box = document.querySelector('.box');
+
+        let box1 = document.createElement('div');
+        box1.classList.add("babyBox");
+        box.appendChild(box1);
+
+        box1.style.borderRadius = "8px";
+        box1.style.color = "white";
+        box1.style.display = "flex";
+        box1.style.justifyContent = "center";
+        box1.style.alignItems = "center";
+
+        box1.innerText = "box"
+    </script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dynamic cards</title>
+</head>
+
+<body>
+    <script>
+
+        fetch('https://fakestoreapi.com/products')
+            .then(res =>res.json()) 
+            .then((value) => {
+                
+
+                value.forEach(product => {
+                    let card = document.createElement('div')
+                    let image = document.createElement('img')
+                    let heading = document.createElement('h2')
+                    let para = document.createElement('p')
+                    let price= document.createElement("h3")
+                        
+
+                    image.src=product.image
+                    image.setAttribute("src", product.image)
+                    image.setAttribute("alt", product.title)
+                    heading.innerText = product.title
+                    para.innerText = product.description
+                     price.innerText=product.price;
+
+
+                    card.classList = "card"
+                    image.classList = "img"
+                    heading.classList = "heading"
+                    para.classList = "para"
+                    price.classList.add("price")
+
+                    card.appendChild(image)
+                    card.appendChild(heading)
+                    card.appendChild(para)
+                    card.appendChild(price)
+
+                    
+                    document.body.appendChild(card)
+                })
+
+            });
+
+
+
+
+    </script>
+</body>
+
+</html>

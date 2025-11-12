@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document of Object Model</title>
+</head>
+<style>
+    /* body:has(#theme:checked){
+         background: linear-gradient(50deg , #ab12 ,#fae, #de12) no-repeat ;
+         width: 100vh;
+         height: 100vh;
+    } */
+</style>
+
+ <body>
+     <!-- <label for="theme">click</label>
+    <input type="checkbox" hidden id="theme">
+     <div class="card">
+        <img width ="300px" src="https://5.imimg.com/data5/SELLER/Default/2023/8/332112112/KO/OT/LM/2672556/web-development-programming-resized.jpg" alt="">
+        <h1>Heading</h1>
+          <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Vel sunt blanditiis asperiores magnam nemo, saepe
+            aliquam debitis tempore consequuntur, eveniet amet non officiis voluptas accusamus repellendus pariatur est
+            eos nulla!</p>
+         
+        <button id="btn">click here</button>
+        
+    </div>      -->
+
+
+
+
+
+
+</body>
+
+<script>
+    // %%%%%% Selectors %%%%%
+
+    // 1. Element selectors
+
+    // let myarr = document.getElementsByTagName('h1')[1];
+    // myarr.style.color = 'red';
+    // let mypara = document.getElementsByClassName('class1')[2];
+    // mypara.style.color = "green";
+    // let mybtn = document.getElementById('btn')
+    // mybtn.style. background = 'skyblue';
+
+    // es6
+
+    // let myH1 = document.querySelector('h1');
+    // myH1.style.color = " red ";
+    // let para = document.querySelector('p');
+    // para.style.color = "green";
+    // let btn1 = document.querySelector('button');
+    // btn1.style.borderRadius = "5px";
+    // btn1.style.color = "red"
+
+    // let allelement = document.querySelectorAll('.class');
+
+    // card
+
+    // let card = document.querySelector('.card');
+    // card.style.display = "flex";
+    // card.style.justifyContant = "center";
+    // card.style.alignItems = "center";
+    // card.style.flexDirection ="column" 
+    
+    // card.style.width = '300px';
+    // card.style.border =  'solid 3px cyan'
+    // card.style.borderRadius = '7px';
+
+    // let para = document.querySelector("p");
+    // para.style.padding =" 1rem"
+
+
+
+    // let btn = document.querySelector('Button');
+    // btn.style.padding = '5px';
+    // btn.style.background =" cyan"
+    // btn.style.border =" none";
+    // btn.style.borderRadius =" 6px"
+
+    // let myimg = document.querySelector('img');
+    // myimg.style.border  ="cyan"
+
+
+
+
+    // CreatElement
+
+    // Selection
+
+
+    let h1 = document.createElement('h1')
+    let mydiv = document.createElement('div');
+    let mypara = document.createElement('p')
+
+
+//  addingContent
+
+    h1.innerText = 'Hello I am heading';
+    mydiv.innerText = 'Hello World';
+    mypara.innerText = 'Lorem ipsum dolor sit, amet consectetur adipisicing elit. Expedita omnis error corrupti non praesentium, officia consectetur reiciendis quidem libero veniam asperiores, rem quia illo vero in, laudantium eveniet nobis. Aliquam ut quam corporis esse, quis labore eum maiores at? Ut quam minima iure fugiat exercitationem cum similique commodi, blanditiis molestiae.'
+
+
+//   appendding to node
+
+
+    document.body.appendChild(h1);
+    document.body.appendChild(mydiv);
+    document.body.appendChild(mypara);
+
+    
+
+
+    mydiv.style.color = "red";
+    mydiv.style.fontSize = "45px";
+
+    mypara.style.transform = "rotate(25deg)";
+    mypara.style.color = "green";
+   h1.style.color = "blue"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</script>
+
+</html>

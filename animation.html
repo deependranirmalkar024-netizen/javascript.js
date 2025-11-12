@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation</title>
+    <style>
+        body{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 50vh;
+        }
+        .box {
+            width: 90px;
+            height: 90px;
+           border-radius: 50%;
+           background-color: red;
+            animation: Deependra 20s infinite;
+         
+           
+        }
+       
+        
+        
+        @keyframes Deependra {
+            0%{
+                transform: translate(200px,0);
+                transform: scale(3);
+                background-color: blue;
+
+                
+                
+            }
+            25%{
+                transform: translate(0,300px);
+
+            }
+
+            50%{
+                transform: translate(200px,300px);
+                background-color: Green;
+
+            }
+            75%{
+
+            }
+            100%{transform: (200px,300px);
+
+            }
+            
+        }
+        .box:hover{
+            
+            transition: 10s;
+
+           
+           
+            
+                      
+          
+           
+        }
+        
+    </style>
+</head>
+
+<body>
+
+    <div class="box"></div>
+
+</body>
+
+</html>

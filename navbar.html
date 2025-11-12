@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <title>Navbar</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: black;
+            padding: 15px;
+
+        }
+
+        .navlinks a {
+
+            color: white;
+            padding: 25px;
+            text-decoration: none;
+
+        }
+
+        .logo {
+            color: white;
+            font-size: larger;
+        }
+
+        .heading {
+            margin: 200px;
+            font-size: 35px;
+            font-weight: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+        }
+
+        @media (max-widht : 550px) {
+            .navlinks {
+                display: none;
+            }
+        }
+
+        .closebtn {
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo">Deependra </div>
+
+            <div class="navlinks">
+                <label for="open-sidebar" class="closebtn">
+                    <i class="fa-solid fa-cros"></i>
+                </label>
+                <a href="#">News</a>
+                <a href="#">Sports</a>
+                <a href="#">Weather</a>
+                <a href="#"> Map</a>
+                <a href="#"> Image </a>
+            </div>
+            <div class="closebtn">
+                <i class="fa-solid fa-bars"></i>
+
+            </div>
+        </nav>
+
+    </header>
+
+    <div class="heading">
+
+        <h1>Welcome to My Webpage</h1>
+
+    </div>
+
+
+
+
+</body>
+
+</html>

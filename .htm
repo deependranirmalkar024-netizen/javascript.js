@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+        <h1>disco disco</h1>
+        <p>click here to chang page color</p>
+        <button onclick="colorChange()">Start</button>
+        <!-- <button onclick="stopChange()">end</button> -->
+    <script>
+      let btn = document.querySelector('.button')
+
+      
+      function colorGenrator() {
+          let color = "123456789abcdef";
+            let hex = "#"
+        for(let i = 0; i < 6; i++){
+            hex += color[Math.floor(Math.random() * 16)]
+        }
+        return hex;
+      }
+      function colorChange() {
+        setInterval(()=>{
+            document.body.style.background = colorGenrator();
+        }, 100)
+      }
+
+    //   function stopChange(){
+    //     clearInterval(colorChange())
+    //   }
+      
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+       
+body{
+    display: flex;;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+
+
+
+    </style>
+</head>
+
+<body>
+    <div class="card">
+
+        <div class="card-image">
+            <img width="300px"
+                src="https://5.imimg.com/data5/SELLER/Default/2023/8/332112112/KO/OT/LM/2672556/web-development-programming-resized.jpg"
+                alt="">
+        </div>
+        <h1>Heading</h1>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Vel sunt blanditiis asperiores magnam nemo, saepe
+            aliquam debitis tempore consequuntur, eveniet amet non officiis voluptas accusamus repellendus pariatur est
+            eos nulla!</p>
+        <button>click here</button>
+        
+
+
+    </div>
+    
+    
+        
+
+
+
+    <script src="Methods.js"></script>
+    <script>
+
+
+        let card = document.querySelector('.card');
+        card.style.display = 'flex'
+        card.style.flexDirection = 'column'
+        card.style.alignItems = "center"
+        card.style.width = '300px';
+        // card.style.boxShadow = "2px 2px 40px 5px #abdefc"
+       card.style.overflow = 'hidden';
+        card.style.borderRadius = '7px';
+
+        let myh1 = document.querySelector('h1');
+        myh1.style.color = '';
+
+
+        let para = document.querySelector('p');
+        para.style.margin = '1rem';
+
+
+        let btn = document.querySelector('button');
+
+        btn.style.border = 'none';
+        btn.style.color = "white";
+        btn.style.fontWeight = "800"
+        btn.style.background = 'cyan';
+        btn.style.width = '100%';
+        btn.style.padding = '10px';
+
+        let imageBox = document.querySelector('.card-image');
+      
+ imageBox.style.background = "cyan"
+
+
+
+    </script>
+</body>
+
+</html>
